@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "dev": "cd frontend && npm run dev"
+  },
   "dependencies": {
     "react-time-ago": "^7.3.3"
   }
